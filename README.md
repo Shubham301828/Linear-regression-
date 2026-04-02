@@ -1,2 +1,12 @@
-# Linear-regression-
-A simple ML model used to practice linear regression and plotting graph using the libraries Pandas, Matplotlib and Scikit-learn .
+# Linear Regression Project
+
+This project predicts marks based on hours studied using a Linear Regression model.
+
+## Technologies Used
+- Pandas
+- Scikit-learn
+- Matplotlib
+
+## Output
+- Predicted marks for 6 hours
+- Graph visualization of regression line
